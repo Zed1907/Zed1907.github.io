@@ -1,0 +1,73 @@
+{% extends "layout.html" %}
+{% from "components/fieldset.html" import fieldset %}
+{% block content %}
+
+{% call fieldset("cat README.md") %}
+  <h1 class="text-2xl font-bold mb-1">{{ site.name }}</h1>
+  <p class="text-zinc-500 mb-4">{{ site.tagline }}</p>
+  {% for para in site.about %}
+  <p class="my-2 leading-relaxed">{{ para | safe }}</p>
+  {% endfor %}
+  <div class="flex flex-wrap gap-x-4 gap-y-1 font-mono text-sm text-zinc-500 mt-4">
+    <span>📍 {{ site.location }}</span>
+    <span>✉ {{ site.email }}</span>
+    <span>☎ {{ site.phone }}</span>
+  </div>
+{% endcall %}
+
+{% call fieldset("ls projects/") %}
+  {% for p in projects %}
+  <div class="{% if not loop.first %}border-t border-zinc-200 dark:border-zinc-800 mt-4 pt-4{% endif %}">
+    <h3 class="text-lg font-semibold flex flex-wrap items-baseline gap-2">
+      {{ p.title }}{% if p.subtitle %}<span class="text-zinc-500 font-normal text-sm">— {{ p.subtitle }}</span>{% endif %}
+    </h3>
+    <div class="project-body">{{ p.body_html | safe }}</div>
+    <div class="flex flex-wrap gap-1.5 mt-2">
+      {% for tech in p.stack %}<span class="font-mono text-xs bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded px-1.5 py-0.5 text-zinc-500">{{ tech }}</span>{% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+{% endcall %}
+
+{% call fieldset("cat experience.log") %}
+  {% for job in site.experience %}
+  <div class="{% if not loop.first %}mt-4{% endif %}">
+    <div class="flex flex-wrap items-baseline justify-between gap-x-4">
+      <h3 class="text-base font-semibold">{{ job.role }}</h3>
+      <span class="font-mono text-xs text-zinc-500">{{ job.when }}</span>
+    </div>
+    <div class="text-blue-500 text-sm mb-1">{{ job.org }}</div>
+    <ul class="list-none p-0 m-0">
+      {% for pt in job.points %}
+      <li class="relative pl-[1.1rem] my-1 text-[.92rem] text-zinc-500 dark:text-zinc-400 before:content-['▹'] before:absolute before:left-0 before:text-blue-500">{{ pt }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+{% endcall %}
+
+{% call fieldset("cat skills.txt") %}
+  <div class="grid gap-3">
+    {% for row in site.skills %}
+    <div class="flex flex-wrap items-baseline gap-1.5">
+      <span class="font-mono text-sm text-zinc-500 min-w-[8rem]">{{ row.label }}</span>
+      {% for item in row['items'] %}<span class="font-mono text-xs bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded px-1.5 py-0.5 text-zinc-500">{{ item }}</span>{% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+{% endcall %}
+
+{% call fieldset("cat education.md && git log --oneline") %}
+  <div class="flex flex-wrap items-baseline justify-between gap-x-4">
+    <h3 class="text-base font-semibold">{{ site.education.degree }}</h3>
+    <span class="font-mono text-xs text-zinc-500">{{ site.education.when }}</span>
+  </div>
+  <div class="text-blue-500 text-sm">{{ site.education.school }}</div>
+  <ul class="list-none p-0 mt-4">
+    {% for a in site.achievements %}
+    <li class="relative pl-[1.1rem] my-2 text-[.92rem] text-zinc-500 dark:text-zinc-400 before:content-['▹'] before:absolute before:left-0 before:text-blue-500">{{ a | safe }}</li>
+    {% endfor %}
+  </ul>
+{% endcall %}
+
+{% endblock %}

@@ -1,0 +1,63 @@
+{% from "components/button.html" import button %}<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ site.name }}</title>
+  <meta name="description" content="{{ site.tagline }}" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    // Apply saved theme before first paint to avoid a flash.
+    (function () {
+      var t = localStorage.getItem("theme");
+      var d = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (t === "dark" || (!t && d)) document.documentElement.classList.add("dark");
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: { extend: { fontFamily: {
+        sans: ['"IBM Plex Sans"', "system-ui", "sans-serif"],
+        mono: ['"IBM Plex Mono"', "ui-monospace", "monospace"],
+      } } },
+    };
+  </script>
+  <style>
+    .project-body ul { list-style: none; margin: .5rem 0 0; padding: 0; }
+    .project-body li { position: relative; padding-left: 1.1rem; margin: .3rem 0; font-size: .92rem; color: #52525b; }
+    .project-body li::before { content: "▹"; position: absolute; left: 0; color: #3b82f6; }
+    .dark .project-body li { color: #a1a1aa; }
+  </style>
+</head>
+<body class="font-sans bg-white text-zinc-900 dark:bg-black dark:text-zinc-100 transition-colors">
+  <div class="max-w-5xl mx-auto px-5 py-8 pb-16">
+    <header class="flex flex-wrap items-center justify-between gap-4 mb-8">
+      <span class="font-mono font-semibold"><span class="text-blue-500">~/</span>{{ site.handle }}</span>
+      <nav class="flex flex-wrap items-center gap-2">
+        {{ button("mailto:" ~ site.email, "email", external=False) }}
+        {{ button(site.links.linkedin, "linkedin") }}
+        {{ button(site.links.github, "github") }}
+        <button id="theme-toggle" class="font-mono text-sm border border-zinc-300 dark:border-zinc-700 rounded-md px-2.5 py-1 bg-zinc-50 dark:bg-zinc-900 hover:border-blue-500 transition-colors">◐ theme</button>
+      </nav>
+    </header>
+
+    {% block content %}{% endblock %}
+
+    <footer class="font-mono text-xs text-zinc-500 text-center mt-4">
+      <span class="text-blue-500">$</span> echo "built with python + jinja"
+    </footer>
+  </div>
+  <script>
+    document.getElementById("theme-toggle").addEventListener("click", function () {
+      var h = document.documentElement;
+      h.classList.toggle("dark");
+      localStorage.setItem("theme", h.classList.contains("dark") ? "dark" : "light");
+    });
+  </script>
+</body>
+</html>

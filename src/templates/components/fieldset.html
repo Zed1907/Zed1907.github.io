@@ -1,0 +1,6 @@
+{% macro fieldset(command) %}
+<fieldset class="border border-zinc-300 dark:border-zinc-800 rounded-lg px-6 pt-4 pb-6 mb-7 bg-zinc-50/60 dark:bg-zinc-950">
+  <legend class="font-mono text-sm text-zinc-500 px-2 ml-1"><span class="text-blue-500">$</span> {{ command }}</legend>
+  {{ caller() }}
+</fieldset>
+{% endmacro %}

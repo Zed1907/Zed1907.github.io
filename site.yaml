@@ -1,0 +1,47 @@
+# ── Edit everything about you here ────────────────────────────────────────────
+name: "Raja Pratheek Nayaka"
+handle: "raja-pratheek"          # shown as ~/handle in the header
+tagline: "Machine Learning & LLM / GenAI Engineer · Bengaluru, India"
+location: "Bengaluru, India"
+email: "rajanayaka9740@gmail.com"
+phone: "+91 63625 44353"
+
+links:
+  github: "https://github.com/YOUR-GITHUB"          # <-- replace
+  linkedin: "https://www.linkedin.com/in/YOUR-LINKEDIN"   # <-- replace
+
+# About paragraphs (HTML like <strong> is allowed)
+about:
+  - "I build production-grade LLM applications — retrieval-augmented generation (RAG), semantic search, and FastAPI backends that turn messy data into answers people can actually trust. I care most about <strong>grounding and hallucination control</strong>: my work leans toward citation-first designs where every answer points back to its source."
+  - "Currently finishing my B.E. in Electronics &amp; Communication Engineering at CMR Institute of Technology (2026). Recently interned at Hindustan Aeronautics Limited building NLP pipelines for a large-scale production environment."
+
+experience:
+  - role: "Software Engineering Intern"
+    org: "Hindustan Aeronautics Limited (HAL) · Bengaluru, India"
+    when: "Jul 2025 – Aug 2025"
+    points:
+      - "Contributed to AI-driven aerospace applications, focusing on system integration and end-to-end testing in Python."
+      - "Built NLP pipelines for technical document analysis and classification, improving information-retrieval efficiency in a large-scale production environment."
+      - "Gained hands-on exposure to computer-vision models for avionics systems and embedded workflows."
+
+skills:
+  - label: "languages/"
+    items: ["Python", "SQL", "Java", "JavaScript"]
+  - label: "ai-ml/"
+    items: ["RAG", "LangChain", "Hugging Face", "TensorFlow", "PyTorch", "SentenceTransformers", "Prompt Engineering"]
+  - label: "data/"
+    items: ["ChromaDB", "Vector DBs", "MongoDB", "SQLite", "Embeddings", "Semantic Search"]
+  - label: "backend/"
+    items: ["FastAPI", "Flask", "REST APIs", "JSON", "Docker", "Git/GitHub"]
+  - label: "cloud/"
+    items: ["Google Cloud Platform"]
+
+education:
+  degree: "B.E. Electronics & Communication Engineering"
+  school: "CMR Institute of Technology, Bengaluru · CGPA 8.4/10"
+  when: "2022 – 2026"
+
+achievements:
+  - "Top 10 of 120+ teams — Social Hackathon 2025"
+  - "Top 5 of 60+ teams — Rapid Innovation Hackathon 2025"
+  - "ComSoc Chair (2025) &amp; Joint Secretary (2024), IEEE Student Branch CMRIT — organized ICECCC 2025 and campus events, coordinating volunteers across cross-functional teams."
