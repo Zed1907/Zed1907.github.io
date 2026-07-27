@@ -1,47 +1,45 @@
 # ── Edit everything about you here ────────────────────────────────────────────
 name: "Raja Pratheek Nayaka"
 handle: "raja-pratheek"          # shown as ~/handle in the header
-tagline: "Machine Learning & LLM / GenAI Engineer · Bengaluru, India"
+tagline: "AI Automation Engineer · RAG · LLM Orchestration · Workflow Automation"
 location: "Bengaluru, India"
 email: "rajanayaka9740@gmail.com"
 phone: "+91 63625 44353"
 
 links:
-  github: "https://github.com/Zed1907"          # <-- replace
-  linkedin: "https://www.linkedin.com/in/raja-pratheek-nayaka/"   # <-- replace
+  github: "https://github.com/Zed1907"
+  linkedin: "https://www.linkedin.com/in/raja-pratheek-nayaka/"
 
 # About paragraphs (HTML like <strong> is allowed)
 about:
-  - "I build production-grade LLM applications — retrieval-augmented generation (RAG), semantic search, and FastAPI backends that turn messy data into answers people can actually trust. I care most about <strong>grounding and hallucination control</strong>: my work leans toward citation-first designs where every answer points back to its source."
-  - "Currently finishing my B.E. in Electronics &amp; Communication Engineering at CMR Institute of Technology (2026). Recently interned at Hindustan Aeronautics Limited building NLP pipelines for a large-scale production environment."
+  - "I automate the work that people shouldn't be doing by hand. Most of that means <strong>RAG pipelines, LLM orchestration, and Python services</strong> that take something slow and manual — triaging tickets, checking documents, digging through lecture notes — and turn it into something that runs on its own and can be trusted."
+  - "What I care about most is <strong>whether the output holds up</strong>. So I build systems that cite their sources, degrade gracefully when a model is slow or unavailable, and route low-confidence cases to a human instead of guessing. At HAL I cut a certification turnaround from three days to two hours; in my own projects I've wired retrieval evals into CI so regressions surface on every push."
+  - "Finishing my B.E. in Electronics &amp; Communication Engineering at CMR Institute of Technology (May 2026), based in Bengaluru."
 
 experience:
   - role: "Software Engineering Intern"
     org: "Hindustan Aeronautics Limited (HAL) · Bengaluru, India"
     when: "Jul 2025 – Aug 2025"
     points:
-      - "Contributed to AI-driven aerospace applications, focusing on system integration and end-to-end testing in Python."
-      - "Built NLP pipelines for technical document analysis and classification, improving information-retrieval efficiency in a large-scale production environment."
-      - "Gained hands-on exposure to computer-vision models for avionics systems and embedded workflows."
+      - "Cut pre-flight equipment certification turnaround from <strong>3 days to 2 hours</strong> with a Python NLP pipeline that classified 30 airworthiness documents, checked recorded values against minimum specification thresholds, and flagged non-conforming entries for engineer sign-off."
+      - "Automated <strong>40 integration test scenarios</strong> in Python for AI-driven aerospace tooling, replacing a manual QA pass and catching 15 defects before system integration."
+      - "Evaluated a computer vision model for avionics inspection across <strong>500 labeled test cases</strong>, documenting the accuracy and latency trade-offs for the embedded deployment team."
 
 skills:
   - label: "languages/"
-    items: ["Python", "SQL", "Java", "JavaScript"]
-  - label: "ai-ml/"
-    items: ["RAG", "LangChain", "Hugging Face", "TensorFlow", "PyTorch", "SentenceTransformers", "Prompt Engineering"]
-  - label: "data/"
-    items: ["ChromaDB", "Vector DBs", "MongoDB", "SQLite", "Embeddings", "Semantic Search"]
-  - label: "backend/"
-    items: ["FastAPI", "Flask", "REST APIs", "JSON", "Docker", "Git/GitHub"]
-  - label: "cloud/"
-    items: ["Google Cloud Platform"]
+    items: ["Python", "SQL", "JavaScript", "Java"]
+  - label: "ai-llm/"
+    items: ["RAG", "LLM Orchestration", "Prompt Engineering", "Context Engineering", "Structured Outputs", "Embeddings", "Semantic Search", "LangChain", "Ollama"]
+  - label: "automation-data/"
+    items: ["Workflow Automation", "REST API Integration", "Docker", "GitHub Actions (CI)", "Git/GitHub", "ChromaDB", "Vector DBs (HNSW)", "SQLite", "MongoDB"]
+  - label: "backend-tools/"
+    items: ["FastAPI", "Flask", "Google Cloud Platform", "Cursor", "Claude Code", "Postman"]
 
 education:
   degree: "B.E. Electronics & Communication Engineering"
   school: "CMR Institute of Technology, Bengaluru · CGPA 8.4/10"
-  when: "2022 – 2026"
+  when: "Dec 2022 – May 2026"
 
 achievements:
-  - "Top 10 of 120+ teams — Social Hackathon 2025"
-  - "Top 5 of 60+ teams — Rapid Innovation Hackathon 2025"
-  - "ComSoc Chair (2025) &amp; Joint Secretary (2024), IEEE Student Branch CMRIT — organized ICECCC 2025 and campus events, coordinating volunteers across cross-functional teams."
+  - "Top 10 of 120+ teams at Social Hackathon 2025; Top 5 of 60+ teams at Rapid Innovation Hackathon 2025."
+  - "ComSoc Chair (2025) and Joint Secretary (2024), IEEE Student Branch CMRIT — led 20 volunteers to deliver ICECCC 2025 for 158 attendees, coordinating external speakers, faculty sponsors, and vendors."

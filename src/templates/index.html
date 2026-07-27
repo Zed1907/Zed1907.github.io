@@ -20,6 +20,7 @@
   <div class="{% if not loop.first %}border-t border-zinc-200 dark:border-zinc-800 mt-4 pt-4{% endif %}">
     <h3 class="text-lg font-semibold flex flex-wrap items-baseline gap-2">
       {{ p.title }}{% if p.subtitle %}<span class="text-zinc-500 font-normal text-sm">— {{ p.subtitle }}</span>{% endif %}
+      {% if p.repo %}<a href="{{ p.repo }}" target="_blank" rel="noopener" class="font-mono text-xs text-blue-500 hover:underline">[repo]</a>{% endif %}
     </h3>
     <div class="project-body">{{ p.body_html | safe }}</div>
     <div class="flex flex-wrap gap-1.5 mt-2">
@@ -39,7 +40,7 @@
     <div class="text-blue-500 text-sm mb-1">{{ job.org }}</div>
     <ul class="list-none p-0 m-0">
       {% for pt in job.points %}
-      <li class="relative pl-[1.1rem] my-1 text-[.92rem] text-zinc-500 dark:text-zinc-400 before:content-['▹'] before:absolute before:left-0 before:text-blue-500">{{ pt }}</li>
+      <li class="relative pl-[1.1rem] my-1 text-[.92rem] text-zinc-500 dark:text-zinc-400 before:content-['▹'] before:absolute before:left-0 before:text-blue-500">{{ pt | safe }}</li>
       {% endfor %}
     </ul>
   </div>

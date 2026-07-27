@@ -40,6 +40,7 @@ def load_projects():
                 "title": meta.get("title", path.stem),
                 "subtitle": meta.get("subtitle", ""),
                 "stack": meta.get("stack", []),
+                "repo": meta.get("repo", ""),
                 "order": meta.get("order", 999),
                 "body_html": _md.convert(post.content),
                 "slug": path.stem,
